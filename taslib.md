@@ -8,13 +8,13 @@ from taslib import *
 
 * **d** _(boolean)_: Whether Debug Mode is enabled
 
-Enables debug mode. Does not currently work.
+Enables debug mode.
 
 ## dprint(str)
 
 * **str** _(string)_: A string.
 
-Prints **str** if debug mode is enabled. Does not currently work.
+Prints **str** if debug mode is enabled.
 
 ## keyCodeFromString(keyString)
 
