@@ -49,11 +49,13 @@ Opens **app** using OS calls, then waits for the window to show up.
 
 ## mCurPos()
 
-## mClickHere(delay=0, reps=1)
-
 ## mDownHere(delay=0)
 
 ## mUpHere(delay=0)
+
+## mClickHere(delay=0, reps=1)
+
+## mHoldHere(delay=0, reps=1)
 
 # Keyboard
 
